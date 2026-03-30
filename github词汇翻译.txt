@@ -1,4 +1,4 @@
-3.添加一句话
+3.添加一句话.
 Settings-设置
 Two-factor authentication-双重身份验证
 https://github.com/docmirror/dev-sidecar   github.com主域名   docmirror开发者名字  dev-sidecar 是仓库的英文名字
